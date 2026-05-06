@@ -29,7 +29,7 @@ Output: Professional structured bug report with all required fields
 3. Restart Claude
 
 ### Claude.ai Projects
-1. Copy content from `skills/qa-bug-report-generator.md`
+1. Copy content from `skills/bug-report/SKILL.md`
 2. Paste into your project instructions
 3. Start using
 
@@ -102,7 +102,7 @@ Every generated report includes:
 
 ## 🎓 Examples
 
-See `examples/bug-report-examples.md` for:
+See `skills/bug-report/assets/bug-report-examples.md` for:
 - Simple bugs
 - Complex platform-specific issues
 - State management bugs
@@ -157,8 +157,10 @@ The skill processes your input by:
 
 ## 📖 More Info
 
-- **Full documentation:** See `skills/qa-bug-report-generator.md`
-- **Examples:** Check `examples/bug-report-examples.md`
+- **Skill definition:** See `skills/bug-report/SKILL.md`
+- **Bug report template:** See `skills/bug-report/assets/bug-template.md`
+- **Examples:** Check `skills/bug-report/assets/bug-report-examples.md`
+- **Contributing:** See `CONTRIBUTING.md`
 - **License:** MIT (see LICENSE file)
 
 ## ⚡ Time Saved
